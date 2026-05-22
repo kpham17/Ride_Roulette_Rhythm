@@ -1,0 +1,26 @@
+/// @description Insert description here
+// You can write your code in this editor
+
+draw_set_halign(fa_center);
+draw_set_font(Font3);
+draw_text_ext_color(room_width/2, 75, "SECRET RIDE ROULETTE DANCE OFF", 100, room_width*4/5, c_yellow, c_yellow, c_white, c_white, 1);
+
+
+keystr = "* * * * * * _ _ _ _ _ _"
+draw_set_halign(fa_left);
+draw_set_font(Font2);
+draw_text_color(room_width/6, 300, "Song Select", 
+	color1, color1, color1, color1, alpha1);
+draw_text_color(room_width/6, 450, "Hidden Code [R]", 
+	color2, color2, color2, color2, alpha2);
+draw_text_color(room_width/6, 500, string_copy(keystr, 13 - clen*2, 11),
+	color2, color2, color2, color2, alpha2);
+if (display_location) draw_text(room_width/6, 600, hiddenMessage); 
+
+
+
+draw_set_font(Font1);
+draw_text_color(room_width/6 *3 - 40, 310, "(Left[A], Right[S], Select[L])",
+	color1, color1, color1, color1, alpha1);
+draw_text_color(room_width/6 + 40, 375, string(global.song_idx+ 1)+". " + displaynames[global.song_idx],
+	color1, color1, color1, color1, alpha1);
